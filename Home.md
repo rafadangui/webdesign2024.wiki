@@ -72,8 +72,8 @@ A seção do **HEAD** necessita de pelo menos dois elementos, o primeiro é o el
 ```
 
 ### Elementos de exibição
-- [P](elementosexibicao.md#P)
-- [H1-H6](elementosexibicao.md#H1-H6)
-- [HR](elementosexibicao.md#HR)
-- [SPAN](elementosexibicao.md#SPAN)
-- [DIV](elementosexibicao.md#DIV)
+- [P](Elementos-de-Exibição#P)
+- [H1-H6](Elementos-de-Exibição#H1-H6)
+- [HR](Elementos-de-Exibição#HR)
+- [SPAN](Elementos-de-Exibição#SPAN)
+- [DIV](Elementos-de-Exibição#DIV)
