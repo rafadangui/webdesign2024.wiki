@@ -24,3 +24,21 @@ O elemento **B** é responsável pela formatação do texto deixando-o em _negri
 </html>
 ```
 [:arrow_up: Voltar ao início](#elementos-de-formatação)
+
+
+## I
+O elemento **I** é responsável pela formatação do texto deixando-o em _itálico_. Ele é geralmente usado para destacar um trecho do texto, por exemplo, termos técnicos, expressões de outros idiomas ou pensamentos de personagens fictícios. É um elemento **HTML** que necessita de abertura e fechamento e seu conteúdo fica entre as duas _tags_. 
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <title>Minha página web</title>
+    <meta charset="utf-8">
+  </head>
+  <body>
+    <h1>Página Web</h1>
+    <p>O <b>HTML</b> é uma linguagem de marcação que utiliza <i>tags</i> na sua estrutura.</p>
+  </body>
+</html>
+```
+[:arrow_up: Voltar ao início](#elementos-de-formatação)
