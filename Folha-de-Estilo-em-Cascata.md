@@ -27,3 +27,29 @@ O exemplo acima nos mostra o _seletor_ **p**, o qual faz referência a _tag_ **P
 No site da Fundação Mozilla podemos ter acesso a todos as propriedades que podem ser utilizadas para estilização dos elementos **HTML**.
 
 [Acesso as Referências do CSS](https://developer.mozilla.org/pt-BR/docs/Web/CSS/Reference)
+
+## Ligando o HTML com o CSS
+Mesmo existindo a possibilidade de inserir o **CSS** no próprio documento **HTML**, o ideal é fazê-los em arquivos separados. Todo arquivos **CSS** tem como extensão, ou seja, tipo de arquivo o _.css_. Para linga-los utilizamos a _tag_ **HTML** de _cabeçalho_ **LINK**. Essa _tag_ tem como parâmetros o tipo de conteúdo do _link_ ```(rel="stylesheet")``` e o caminho até o arquivo ```(href="estilo.css")```.
+
+index.html
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <link rel="stylesheet" href="estilo.css">
+    <title>Minha página web</title>
+    <meta charset="utf-8">
+  </head>
+  <body>
+    <p>Essa é minha primeira página web</p>
+  </body>
+</html>
+```
+
+estilo.css
+```CSS
+p {
+  color: blue;
+  font-size: 14px;
+}
+```
