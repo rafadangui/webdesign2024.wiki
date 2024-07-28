@@ -1,5 +1,12 @@
 # Folha de Estilo em Cascata
 
+## Itens do documento
+- [Introdução](#Introdução)
+- [Regra CSS](#Regra-CSS)
+- [Referência de CSS](#Referência-de-CSS)
+- [Ligando o HTML com o CSS](#Ligando-o-HTML-com-o-CSS)
+
+
 ## Introdução
 Mais conhecida como **CSS**, é utilizada como estilização ou seja, formatação dos elementos contidos em um documento **HTML**. O **HTML** foi criado para ser uma linguagem exclusivamente de marcação e estruturação de conteúdo, isso significa que, segundo seus idealizadores não cabe ao **HTML** fornecer informações ao navegador do usuário sobre a apresentação dos elementos, por exemplo: cores de letras, tamanhos, posicionamentos e todos os aspectos visuais. Cabe ao **CSS** essa função de apresentação de um documento.
 
