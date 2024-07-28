@@ -84,3 +84,10 @@ A seção do **HEAD** necessita de pelo menos dois elementos, o primeiro é o el
 - [STRONG](Elementos-de-Formatação#STRONG)
 - [CENTER](Elementos-de-Formatação#CENTER)
 - [BR](Elementos-de-Formatação#BR)
+
+### Folha de Estilo em Cascata
+- [Introdução](Folha-de-Estilo-em-Cascata#Introdução)
+- [Regra CSS](Folha-de-Estilo-em-Cascata#Regra-CSS)
+- [Referência de CSS](Folha-de-Estilo-em-Cascata#Referência-de-CSS)
+- [Ligando o HTML com o CSS](Folha-de-Estilo-em-Cascata#ligando-o-html-com-o-css)
+
