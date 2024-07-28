@@ -1,7 +1,7 @@
 # Elementos de Formatação
 Os elementos/_tag_ de formatação são responsáveis pela forma como o conteúdo será exibido em uma página **HTML**.
 
-** Itens do documento
+## Itens do documento
 - [B](#B)
 - [I](#I)
 - [STRONG](#STRONG)
