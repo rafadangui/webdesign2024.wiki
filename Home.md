@@ -77,3 +77,10 @@ A seção do **HEAD** necessita de pelo menos dois elementos, o primeiro é o el
 - [HR](Elementos-de-Exibição#HR)
 - [SPAN](Elementos-de-Exibição#SPAN)
 - [DIV](Elementos-de-Exibição#DIV)
+
+### Elementos de formatação
+- [B]((Elementos-de-Formatação#B)
+- [I]((Elementos-de-Formatação#I)
+- [STRONG]((Elementos-de-Formatação#STRONG)
+- [CENTER]((Elementos-de-Formatação#CENTER)
+- [BR]((Elementos-de-Formatação#BR)
