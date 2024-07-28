@@ -79,8 +79,8 @@ A seção do **HEAD** necessita de pelo menos dois elementos, o primeiro é o el
 - [DIV](Elementos-de-Exibição#DIV)
 
 ### Elementos de formatação
-- [B]((Elementos-de-Formatação#B)
-- [I]((Elementos-de-Formatação#I)
-- [STRONG]((Elementos-de-Formatação#STRONG)
-- [CENTER]((Elementos-de-Formatação#CENTER)
-- [BR]((Elementos-de-Formatação#BR)
+- [B](Elementos-de-Formatação#B)
+- [I](Elementos-de-Formatação#I)
+- [STRONG](Elementos-de-Formatação#STRONG)
+- [CENTER](Elementos-de-Formatação#CENTER)
+- [BR](Elementos-de-Formatação#BR)
