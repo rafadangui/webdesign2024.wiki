@@ -1,10 +1,15 @@
 # Folha de Estilo em Cascata
 
-## Itens do documento
+## Sumário
 - [Introdução](#Introdução)
 - [Regra CSS](#Regra-CSS)
 - [Referência de CSS](#Referência-de-CSS)
 - [Ligando o HTML com o CSS](#Ligando-o-HTML-com-o-CSS)
+- [Seletores simples no CSS](#Seletores-simples-no-CSS)
+  - [Conceito de Seletores Simples](#Conceito-de-Seletores-Simples)
+    - [Seletor de Elemento \(Tag\)](#Seletor-de-Elemento-(Tag))
+    - [Seletor de classe](#Seletor-de-classe)
+    - [Seletor de ID](#Seletor-de-ID)
 
 
 ## Introdução
@@ -30,10 +35,14 @@ p { -> Seletor
 ``` 
 O exemplo acima nos mostra o _seletor_ **p**, o qual faz referência a _tag_ **P** do **HTML**, irá ter sua cor alterada para azul e o tamanho da sua letra alterada para 14 pixels.
 
+[:arrow_up: Voltar ao início](#sumário)
+
 ## Referência de CSS
 No site da Fundação Mozilla podemos ter acesso a todos as propriedades que podem ser utilizadas para estilização dos elementos **HTML**.
 
 [Acesso as Referências do CSS](https://developer.mozilla.org/pt-BR/docs/Web/CSS/Reference)
+
+[:arrow_up: Voltar ao início](#sumário)
 
 ## Ligando o HTML com o CSS
 Mesmo existindo a possibilidade de inserir o **CSS** no próprio documento **HTML**, o ideal é fazê-los em arquivos separados. Todo arquivos **CSS** tem como extensão, ou seja, tipo de arquivo o _.css_. Para linga-los utilizamos a _tag_ **HTML** de _cabeçalho_ **LINK**. Essa _tag_ tem como parâmetros o tipo de conteúdo do _link_ ```(rel="stylesheet")``` e o caminho até o arquivo ```(href="estilo.css")```.
@@ -60,3 +69,34 @@ p {
   font-size: 14px;
 }
 ```
+
+[:arrow_up: Voltar ao início](#sumário)
+
+## Seletores Simples no CSS
+
+### Conceito de Seletores Simples
+
+Os seletores simples são a base da maioria das folhas de estilo CSS. Eles permitem que você selecione elementos HTML específicos para aplicar estilos. Os principais seletores simples são os de elemento (tag), classe e ID. 
+
+[:arrow_up: Voltar ao início](#sumário)
+
+#### Seletor de Elemento (Tag)
+
+O seletor de elemento, também conhecido como seletor de tag, seleciona todos os elementos de um determinado tipo dentro de um documento HTML. Isso significa que, quando você aplica um estilo a um seletor de elemento, todos os elementos desse tipo receberão o estilo especificado. 
+
+Por exemplo, se você usar o seletor `p`, todos os parágrafos (`<p>`) no documento serão estilizados conforme definido no CSS.
+
+**Exemplo:**
+
+```css
+/* estilo.css */
+p {
+    color: blue;
+    font-size: 18px;
+}
+```
+
+[:arrow_up: Voltar ao início](#sumário)
+
+#### Seletor de classe
+Seleciona todos os elementos com uma classe específica. Utiliza-se um ponto (.) seguido do nome da classe. Para ser utilizado, este seletor, 
