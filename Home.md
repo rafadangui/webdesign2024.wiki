@@ -77,6 +77,14 @@ A seção do **HEAD** necessita de pelo menos dois elementos, o primeiro é o el
 - [HR](Elementos-de-Exibição#HR)
 - [SPAN](Elementos-de-Exibição#SPAN)
 - [DIV](Elementos-de-Exibição#DIV)
+- [Listas](Elementos-de-Exibição#Listas)
+  - [Lista Não Ordenada](Elementos-de-Exibição#Lista-Não-Ordenada)
+  - [Item de Lista](Elementos-de-Exibição#Item-de-Lista)
+  - [Lista Ordenada](Elementos-de-Exibição#Lista-Ordenada)
+  - [Lista de Definição](Elementos-de-Exibição#Lista-de-Definição)
+  - [Termo de Definição](Elementos-de-Exibição#Termo-de-Definição)
+  - [Descrição de Definição](Elementos-de-Exibição#Descrição-de-Definição)
+
 
 ### Elementos de formatação
 - [B](Elementos-de-Formatação#B)
