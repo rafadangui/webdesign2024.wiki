@@ -90,4 +90,13 @@ A seção do **HEAD** necessita de pelo menos dois elementos, o primeiro é o el
 - [Regra CSS](Folha-de-Estilo-em-Cascata#Regra-CSS)
 - [Referência de CSS](Folha-de-Estilo-em-Cascata#Referência-de-CSS)
 - [Ligando o HTML com o CSS](Folha-de-Estilo-em-Cascata#ligando-o-html-com-o-css)
+- [Seletores simples no CSS](Folha-de-Estilo-em-Cascata#Seletores-simples-no-CSS)
+  - [Conceito de Seletores Simples](Folha-de-Estilo-em-Cascata#Conceito-de-Seletores-Simples)
+    - [Seletor de Elemento \(Tag\)](Folha-de-Estilo-em-Cascata#Seletor-de-Elemento-(Tag))
+    - [Seletor de classe](Folha-de-Estilo-em-Cascata#Seletor-de-classe)
+      - [Vantagens do Uso de Classes](Folha-de-Estilo-em-Cascata#Vantagens-do-Uso-de-Classes)
+      - [Combinação de Classes](Folha-de-Estilo-em-Cascata#Combinação-de-Classes)
+    - [Seletor de ID](Folha-de-Estilo-em-Cascata#Seletor-de-ID)
+      - [Vantagens do Uso de IDs](Folha-de-Estilo-em-Cascata#Vantagens-do-Uso-de-IDs)
+      - [Combinação com Outros Seletores](Folha-de-Estilo-em-Cascata#Combinação-com-Outros-Seletores)
 
