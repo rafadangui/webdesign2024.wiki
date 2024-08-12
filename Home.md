@@ -84,6 +84,10 @@ A seção do **HEAD** necessita de pelo menos dois elementos, o primeiro é o el
   - [Lista de Definição](Elementos-de-Exibição#Lista-de-Definição)
   - [Termo de Definição](Elementos-de-Exibição#Termo-de-Definição)
   - [Descrição de Definição](Elementos-de-Exibição#Descrição-de-Definição)
+- [Link](Elementos-de-Exibição#Link)
+  - [Conceito de Link](Elementos-de-Exibição#Conceito-de-Link)
+  - [Tipos de Links](Elementos-de-Exibição#Tipos-de-Links)
+  - [Importância dos Links](Elementos-de-Exibição#Importância-dos-Links)
 
 
 ### Elementos de formatação
