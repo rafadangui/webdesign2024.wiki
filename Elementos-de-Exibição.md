@@ -205,3 +205,31 @@ A _tag_ ```<dd>``` é usada para fornecer a descrição ou definição de um ter
 </html>
 ```
 [:arrow_up: Voltar ao início](#sumário)
+
+## Link
+Um _link_, no contexto da web, é um elemento clicável que permite ao usuário navegar de uma página para outra, acessar recursos, ou realizar uma ação específica. Ele é geralmente implementado utilizando a tag ```<a>``` (de "anchor" ou âncora) no HTML, que cria uma referência de hipertexto. 
+
+### Conceito de Link
+- **Navegação:** A função principal de um link é conectar páginas da web, permitindo a navegação entre elas. Isso é fundamental para a estrutura da internet, que é basicamente uma rede de documentos interligados.
+- **Ação:** Além de redirecionar o usuário para outra página, um link também pode desencadear outras ações, como o download de um arquivo, o envio de um e-mail, ou o redirecionamento para uma seção específica da mesma página.
+
+### Tipos de Links
+1. **Link Interno:** Aponta para uma página ou recurso dentro do mesmo domínio.
+   - **Uso:** Navegação entre páginas do mesmo site.
+2. **Link Externo:** Aponta para uma página ou recurso em um domínio diferente.
+   - **Uso:** Navegação para um site externo ou recurso fora do domínio atual.
+3. **Link de Âncora:** Aponta para uma seção específica dentro da mesma página, utilizando um identificador (id).
+   - **Uso:** Facilitando a navegação em páginas longas.
+4. **Link para E-mail:** Abre o cliente de e-mail do usuário para enviar um e-mail para o endereço especificado.
+   - **Uso:** Facilitar o contato direto via e-mail.
+5. **Link para Download:** Aponta para um arquivo que o usuário pode baixar.
+   - **Uso:** Disponibilizar arquivos para download.
+6. **Link com Atributo target:** Define onde o link será aberto.
+   - **Uso:** Controlar o comportamento do navegador ao abrir o link.
+
+### Importância dos Links
+- **Estrutura da Web:** Links são a base da navegação na web, conectando páginas e recursos de forma estruturada.
+- **SEO (Search Engine Optimization):** Links ajudam motores de busca a indexar e avaliar a relevância das páginas, influenciando o posicionamento nos resultados de busca.
+- **Acessibilidade:** Links bem descritos ajudam usuários com deficiência visual ou outros problemas de acessibilidade a navegar de forma eficiente usando leitores de tela ou outros dispositivos assistivos.
+
+[:arrow_up: Voltar ao início](#sumário)
