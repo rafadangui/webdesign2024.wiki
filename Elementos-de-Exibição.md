@@ -22,6 +22,10 @@ Os elementos/_tag_ de exibição são responsáveis por exibir conteúdo para o 
     - [Estrutura Básica](#Estrutura-Básica)
     - [Tipos de Links com `<a>`](#Tipos-de-Links-com-a)
     - [Usabilidade e Acessibilidade](#Usabilidade-e-Acessibilidade)
+- [IMG](#IMG)
+  - [Estrutura Básica](#Estrutura-Básica)
+  - [Atributos Comuns](#Atributos-Comuns)
+  - [Considerações Importantes](#Considerações-Importantes)
 
 
 ## P
@@ -416,51 +420,20 @@ A estrutura básica da tag `<img>` é:
 <img src="imagem-baixa.jpg" alt="Descrição" 
      srcset="imagem-media.jpg 600w, imagem-alta.jpg 1200w"
      sizes="(max-width: 600px) 480px, 800px">
-usemap: Associa a imagem a um mapa de imagem interativo (imagem clicável).
+```
 
-Exemplo:
+7. **usemap:** Associa a imagem a um mapa de imagem interativo (imagem clicável).
 
-html
-Copy code
+**Exemplo:**
+
+```html
 <img src="mapa.jpg" alt="Mapa" usemap="#imagem-mapa">
-
 <map name="imagem-mapa">
     <area shape="rect" coords="34,44,270,350" alt="Área" href="link.html">
 </map>
-Exemplos de Uso
-Imagem Simples:
 
-html
-Copy code
-<img src="foto.jpg" alt="Foto de Paisagem">
-Imagem com Dimensões Especificadas:
-
-html
-Copy code
-<img src="foto.jpg" alt="Paisagem" width="600" height="400">
-Imagem Responsiva com srcset:
-
-html
-Copy code
-<img src="imagem-pequena.jpg" alt="Descrição"
-     srcset="imagem-media.jpg 800w, imagem-grande.jpg 1200w"
-     sizes="(max-width: 600px) 480px, 800px">
-Imagem com Carregamento Preguiçoso:
-
-html
-Copy code
-<img src="imagem.jpg" alt="Imagem Preguiçosa" loading="lazy">
-Imagem Mapa:
-
-html
-Copy code
-<img src="mapa.jpg" alt="Mapa Interativo" usemap="#mapa-exemplo">
-
-<map name="mapa-exemplo">
-    <area shape="rect" coords="34,44,270,350" alt="Seção" href="secao.html">
-</map>
-Considerações Importantes
-Acessibilidade: Sempre use o atributo alt para descrever a imagem para pessoas com deficiência visual e para o caso de falha no carregamento da imagem.
-Performance: Utilize o atributo loading="lazy" e o srcset para carregar imagens de forma otimizada e melhorar o desempenho da página.
+### Considerações Importantes
+- Acessibilidade: Sempre use o atributo alt para descrever a imagem para pessoas com deficiência visual e para o caso de falha no carregamento da imagem.
+- Performance: Utilize o atributo loading="lazy" e o srcset para carregar imagens de forma otimizada e melhorar o desempenho da página.
 Dimensões: Definir width e height ajuda a evitar o "layout shift", onde a página se reorganiza enquanto as imagens estão sendo carregadas.
 
