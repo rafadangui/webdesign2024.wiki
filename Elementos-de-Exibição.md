@@ -319,6 +319,8 @@ href: Define o endereço de destino. Se não for especificado, o link não será
 <a href="documento.pdf" type="application/pdf">Baixar Documento PDF</a>
 ```
 
+[:arrow_up: Voltar ao início](#sumário)
+
 #### Tipos de Links com `<a>`
 1. Link para Outra Página:
 
@@ -345,6 +347,8 @@ href: Define o endereço de destino. Se não for especificado, o link não será
 <a href="relatorio.pdf" download>Baixar Relatório</a>
 ```
 
+[:arrow_up: Voltar ao início](#sumário)
+
 #### Usabilidade e Acessibilidade
 Texto Descritivo: É importante que o texto entre as _tags_ `<a>` e `</a>` seja descritivo. Evitar textos genéricos como "Clique aqui". Isso ajuda tanto na usabilidade quanto na acessibilidade para pessoas que usam leitores de tela.
 
@@ -368,6 +372,8 @@ A estrutura básica da tag `<img>` é:
 ```
 - **src:** O atributo src (source) é obrigatório e define o caminho do arquivo de imagem. Pode ser um caminho relativo ou absoluto.
 - **alt:** O atributo alt (alternative text) é altamente recomendado e oferece uma descrição da imagem, usada por leitores de tela e exibida quando a imagem não pode ser carregada.
+
+[:arrow_up: Voltar ao início](#sumário)
 
 ### Atributos Comuns
 1. **src:** Define a URL ou caminho do arquivo de imagem.
@@ -431,9 +437,13 @@ A estrutura básica da tag `<img>` é:
 <map name="imagem-mapa">
     <area shape="rect" coords="34,44,270,350" alt="Área" href="link.html">
 </map>
+```
+
+[:arrow_up: Voltar ao início](#sumário)
 
 ### Considerações Importantes
 - Acessibilidade: Sempre use o atributo alt para descrever a imagem para pessoas com deficiência visual e para o caso de falha no carregamento da imagem.
 - Performance: Utilize o atributo loading="lazy" e o srcset para carregar imagens de forma otimizada e melhorar o desempenho da página.
 Dimensões: Definir width e height ajuda a evitar o "layout shift", onde a página se reorganiza enquanto as imagens estão sendo carregadas.
 
+[:arrow_up: Voltar ao início](#sumário)
