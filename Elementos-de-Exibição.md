@@ -18,9 +18,9 @@ Os elementos/_tag_ de exibição são responsáveis por exibir conteúdo para o 
   - [Conceito de Link](#Conceito-de-Link)
   - [Tipos de Links](#Tipos-de-Links)
   - [Importância dos Links](#Importância-dos-Links)
-  - [Tag `<a>` no HTML](#Tag-<a>-no-HTML)
-    - [Estrutura Básica[(#Estrutura-Básica)
-    - [Tipos de Links com <a>](#Tipos-de-Links-com-<a>)
+  - [Tag `<a>` no HTML](#Tag-a-no-HTML)
+    - [Estrutura Básica](#Estrutura-Básica)
+    - [Tipos de Links com <a>](#Tipos-de-Links-com)
     - [Usabilidade e Acessibilidade](#Usabilidade-e-Acessibilidade)
 
 
