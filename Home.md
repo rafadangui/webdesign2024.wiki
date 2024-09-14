@@ -88,7 +88,14 @@ A seção do **HEAD** necessita de pelo menos dois elementos, o primeiro é o el
   - [Conceito de Link](Elementos-de-Exibição#Conceito-de-Link)
   - [Tipos de Links](Elementos-de-Exibição#Tipos-de-Links)
   - [Importância dos Links](Elementos-de-Exibição#Importância-dos-Links)
-
+  - [Tag `<a>` no HTML](Elementos-de-Exibição#Tag-a-no-HTML)
+    - [Estrutura Básica](Elementos-de-Exibição#Estrutura-Básica)
+    - [Tipos de Links com `<a>`](Elementos-de-Exibição#Tipos-de-Links-com-a)
+    - [Usabilidade e Acessibilidade](Elementos-de-Exibição#Usabilidade-e-Acessibilidade)
+- [IMG](Elementos-de-Exibição#IMG)
+  - [Estrutura Básica](Elementos-de-Exibição#Estrutura-Básica)
+  - [Atributos Comuns](Elementos-de-Exibição#Atributos-Comuns)
+  - [Considerações Importantes](Elementos-de-Exibição#Considerações-Importantes)
 
 ### Elementos de formatação
 - [B](Elementos-de-Formatação#B)
