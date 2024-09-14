@@ -18,6 +18,10 @@ Os elementos/_tag_ de exibição são responsáveis por exibir conteúdo para o 
   - [Conceito de Link](#Conceito-de-Link)
   - [Tipos de Links](#Tipos-de-Links)
   - [Importância dos Links](#Importância-dos-Links)
+  - [Tag `<a>` no HTML](#Tag-<a>-no-HTML)
+    - [Estrutura Básica[(#Estrutura-Básica)
+    - [Tipos de Links com <a>](#Tipos-de-Links-com-<a>)
+    - [Usabilidade e Acessibilidade](#Usabilidade-e-Acessibilidade)
 
 
 ## P
@@ -236,4 +240,113 @@ Um _link_, no contexto da web, é um elemento clicável que permite ao usuário 
 - **SEO (Search Engine Optimization):** Links ajudam motores de busca a indexar e avaliar a relevância das páginas, influenciando o posicionamento nos resultados de busca.
 - **Acessibilidade:** Links bem descritos ajudam usuários com deficiência visual ou outros problemas de acessibilidade a navegar de forma eficiente usando leitores de tela ou outros dispositivos assistivos.
 
+[:arrow_up: Voltar ao início](#sumário)
+
+### Tag `<a>` no HTML
+
+A tag `<a>` (abreviação de "anchor" ou âncora) é utilizada para criar links em uma página **HTML**. Ela é essencial para a navegação na web, pois permite que o usuário clique em um texto, imagem ou outro elemento e seja redirecionado para outra página, uma seção da mesma página, ou até mesmo um recurso externo.
+
+#### Estrutura Básica
+
+A estrutura básica de um link usando a tag `<a>` é:
+
+```html
+<a href="URL">Texto do Link</a>
+```
+- **href**: O atributo href (Hypertext Reference) define o destino do link. Pode ser uma URL absoluta (completa) ou relativa (relativa ao caminho da página atual).
+- **Texto do Link**: O conteúdo entre as _tags_ `<a>` e `</a>` é o texto que será exibido e clicável pelo usuário.
+Atributos da Tag <a>
+href: Define o endereço de destino. Se não for especificado, o link não será clicável.
+
+***Exemplo:***
+
+```html
+<a href="https://www.exemplo.com">Visitar Exemplo.com</a>
+```
+1. **target:** Especifica onde o link será aberto. Os valores comuns incluem:
+  - "_blank": Abre o link em uma nova aba ou janela.
+  - "_self": Abre o link na mesma janela ou aba (padrão).
+  - "_parent": Abre o link no contexto do pai (em um frame).
+  - "_top": Abre o link na janela principal, ignorando frames.
+
+**Exemplo:**
+
+```html
+<a href="https://www.exemplo.com" target="_blank">Abrir em Nova Aba</a>
+```
+2. **title:** Fornece um texto de dica que aparece quando o usuário passa o mouse sobre o link.
+
+***Exemplo:***
+
+```html
+<a href="https://www.exemplo.com" title="Visite Exemplo.com">Exemplo.com</a>
+```
+
+3. **rel:** Define a relação entre a página atual e a página vinculada. Pode ser útil para SEO e segurança.
+  - "nofollow": Indica aos motores de busca para não seguirem o link.
+  - "noopener" e "noreferrer": Melhoram a segurança ao abrir links em novas abas ou janelas.
+
+***Exemplo:***
+
+```html
+<a href="https://www.exemplo.com" target="_blank" rel="noopener noreferrer">Visitar Exemplo</a>
+```
+
+4. **download:** Permite que o link seja utilizado para baixar um arquivo, em vez de abrir a URL especificada.
+
+***Exemplo:***
+
+```html
+<a href="arquivo.pdf" download>Baixar PDF</a>
+```
+5. **hreflang:** Especifica o idioma do destino do link. Isso é útil em sites multilíngues.
+
+**Exemplo:**
+
+```html
+<a href="https://es.exemplo.com" hreflang="es">Versão em Espanhol</a>
+```
+
+6. **type:** Define o tipo de conteúdo que será carregado (usado principalmente para downloads).
+
+**Exemplo:**
+
+```html
+<a href="documento.pdf" type="application/pdf">Baixar Documento PDF</a>
+```
+
+#### Tipos de Links com <a>
+1. Link para Outra Página:
+
+```html
+<a href="https://www.google.com">Ir para o Google</a>
+```
+
+2. Link Interno (Para uma Seção da Mesma Página):
+
+```html
+<a href="#sobre">Ir para a Seção Sobre</a>
+<h2 id="sobre">Sobre Nós</h2>
+<p>Descrição sobre a empresa...</p>
+```
+
+3. Link para Enviar E-mail:
+
+```html
+<a href="mailto:email@exemplo.com">Enviar E-mail</a>
+```
+4. Link para Download de Arquivo:
+
+```html
+<a href="relatorio.pdf" download>Baixar Relatório</a>
+```
+
+#### Usabilidade e Acessibilidade
+Texto Descritivo: É importante que o texto entre as _tags_ `<a>` e `</a>` seja descritivo. Evitar textos genéricos como "Clique aqui". Isso ajuda tanto na usabilidade quanto na acessibilidade para pessoas que usam leitores de tela.
+
+**Exemplo Ruim:**
+
+```html
+<a href="sobre.html">Clique aqui</a>
+```
 [:arrow_up: Voltar ao início](#sumário)
