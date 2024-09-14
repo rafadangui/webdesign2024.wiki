@@ -20,7 +20,7 @@ Os elementos/_tag_ de exibição são responsáveis por exibir conteúdo para o 
   - [Importância dos Links](#Importância-dos-Links)
   - [Tag `<a>` no HTML](#Tag-a-no-HTML)
     - [Estrutura Básica](#Estrutura-Básica)
-    - [Tipos de Links com <a>](#Tipos-de-Links-com)
+    - [Tipos de Links com <a>](#Tipos-de-Links-com-)
     - [Usabilidade e Acessibilidade](#Usabilidade-e-Acessibilidade)
 
 
@@ -315,7 +315,7 @@ href: Define o endereço de destino. Se não for especificado, o link não será
 <a href="documento.pdf" type="application/pdf">Baixar Documento PDF</a>
 ```
 
-#### Tipos de Links com <a>
+#### Tipos de Links com `<a>`
 1. Link para Outra Página:
 
 ```html
