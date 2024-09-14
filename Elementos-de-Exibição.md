@@ -20,7 +20,7 @@ Os elementos/_tag_ de exibição são responsáveis por exibir conteúdo para o 
   - [Importância dos Links](#Importância-dos-Links)
   - [Tag `<a>` no HTML](#Tag-a-no-HTML)
     - [Estrutura Básica](#Estrutura-Básica)
-    - [Tipos de Links com <a>](#Tipos-de-Links-com-)
+    - [Tipos de Links com `<a>`](#Tipos-de-Links-com-a)
     - [Usabilidade e Acessibilidade](#Usabilidade-e-Acessibilidade)
 
 
