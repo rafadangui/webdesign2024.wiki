@@ -350,3 +350,117 @@ Texto Descritivo: É importante que o texto entre as _tags_ `<a>` e `</a>` seja 
 <a href="sobre.html">Clique aqui</a>
 ```
 [:arrow_up: Voltar ao início](#sumário)
+
+## IMG
+
+A tag `<img>` é utilizada para incorporar imagens em uma página HTML. Ao contrário de outras _tags_ **HTML**, a `<img>` é auto-fechada, ou seja, não tem uma tag de fechamento.
+
+### Estrutura Básica
+
+A estrutura básica da tag `<img>` é:
+
+```html
+<img src="caminho/da/imagem.jpg" alt="Descrição da imagem">
+```
+- **src:** O atributo src (source) é obrigatório e define o caminho do arquivo de imagem. Pode ser um caminho relativo ou absoluto.
+- **alt:** O atributo alt (alternative text) é altamente recomendado e oferece uma descrição da imagem, usada por leitores de tela e exibida quando a imagem não pode ser carregada.
+
+### Atributos Comuns
+1. **src:** Define a URL ou caminho do arquivo de imagem.
+
+**Exemplo:**
+
+```html
+<img src="imagem.jpg" alt="Descrição da Imagem">
+```
+
+2. **alt:** Texto alternativo que descreve a imagem.
+
+**Exemplo:**
+
+```html
+<img src="foto.jpg" alt="Uma bela paisagem">
+```
+
+3. **width e height:** Definem a largura e a altura da imagem, em pixels ou porcentagem.
+
+**Exemplo:**
+
+```html
+<img src="imagem.jpg" alt="Descrição" width="500" height="300">
+```
+
+4. **title:** Adiciona um texto de dica (tooltip) que aparece quando o usuário passa o mouse sobre a imagem.
+
+**Exemplo:**
+
+```html
+<img src="imagem.jpg" alt="Descrição" title="Título da Imagem">
+```
+
+5. loading: Define o comportamento de carregamento da imagem.
+  - "lazy": Carrega a imagem somente quando estiver visível na página.
+  - "eager": Carrega a imagem imediatamente.
+
+**Exemplo:**
+
+```html
+<img src="imagem.jpg" alt="Descrição" loading="lazy">
+```
+
+6. **srcset:** Define múltiplas fontes de imagem para diferentes resoluções de tela.
+
+**Exemplo:**
+
+```html
+<img src="imagem-baixa.jpg" alt="Descrição" 
+     srcset="imagem-media.jpg 600w, imagem-alta.jpg 1200w"
+     sizes="(max-width: 600px) 480px, 800px">
+usemap: Associa a imagem a um mapa de imagem interativo (imagem clicável).
+
+Exemplo:
+
+html
+Copy code
+<img src="mapa.jpg" alt="Mapa" usemap="#imagem-mapa">
+
+<map name="imagem-mapa">
+    <area shape="rect" coords="34,44,270,350" alt="Área" href="link.html">
+</map>
+Exemplos de Uso
+Imagem Simples:
+
+html
+Copy code
+<img src="foto.jpg" alt="Foto de Paisagem">
+Imagem com Dimensões Especificadas:
+
+html
+Copy code
+<img src="foto.jpg" alt="Paisagem" width="600" height="400">
+Imagem Responsiva com srcset:
+
+html
+Copy code
+<img src="imagem-pequena.jpg" alt="Descrição"
+     srcset="imagem-media.jpg 800w, imagem-grande.jpg 1200w"
+     sizes="(max-width: 600px) 480px, 800px">
+Imagem com Carregamento Preguiçoso:
+
+html
+Copy code
+<img src="imagem.jpg" alt="Imagem Preguiçosa" loading="lazy">
+Imagem Mapa:
+
+html
+Copy code
+<img src="mapa.jpg" alt="Mapa Interativo" usemap="#mapa-exemplo">
+
+<map name="mapa-exemplo">
+    <area shape="rect" coords="34,44,270,350" alt="Seção" href="secao.html">
+</map>
+Considerações Importantes
+Acessibilidade: Sempre use o atributo alt para descrever a imagem para pessoas com deficiência visual e para o caso de falha no carregamento da imagem.
+Performance: Utilize o atributo loading="lazy" e o srcset para carregar imagens de forma otimizada e melhorar o desempenho da página.
+Dimensões: Definir width e height ajuda a evitar o "layout shift", onde a página se reorganiza enquanto as imagens estão sendo carregadas.
+
